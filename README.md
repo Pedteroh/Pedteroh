@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Pedro Henrique 👋
 
-<!--
-**Pedteroh/Pedteroh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer building **offline-first, privacy-respecting apps**. I believe your data should stay on your device — no accounts, no tracking, no internet required.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📁 [H Files](https://github.com/Pedteroh/H-files)
+A 100% offline Android file manager with a liquid glass design and a theme that follows your system. No internet access, no tracking. Licensed under GPL-3.0.
+
+⬇️ [Download the latest release](https://github.com/Pedteroh/H-files/releases/latest)
+
+### 🖼️ [Agaleria](https://github.com/Pedteroh/Agaleria)
+A 100% offline Android photo and video gallery with albums and collections, a private album, trash, and Studio. No internet access, no tracking. Licensed under GPL-3.0.
+
+⬇️ [Download the latest release](https://github.com/Pedteroh/Agaleria/releases/latest)
+
+## Principles
+
+- 🔒 **Privacy first** — apps that work without asking for your data
+- 📴 **Offline by design** — everything runs on your device
+- 🆓 **Open source** — free software under GPL-3.0
